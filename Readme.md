@@ -191,7 +191,7 @@ GOOGLE_API_KEY=your_key
 ## 👨‍💻 Author
 
 **Sonu Kumar**
-[GitHub](https://github.com/Sonu1123k) • [LeetCode](https://leetcode.com/Sonuyad01)
+[GitHub](https://github.com/Sonu1123k) • [LeetCode](https://leetcode.com/Sonuyad01) • [linkedin](https://www.linkedin.com/in/sonu1123k)
 
 ---
 
