@@ -1,0 +1,49 @@
+# Core LangChain ecosystem
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-mistralai
+
+# Gemini integration
+langchain-google-genai>=2.0.0
+google-generativeai>=0.8.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Search tools
+tavily-python>=0.5.0
+
+# Web scraping
+beautifulsoup4>=4.12.3
+requests>=2.32.0
+lxml>=5.2.0
+
+# Agent + LCEL + runnables
+langgraph>=0.2.0
+
+# Parsing / structured outputs
+pydantic>=2.0.0
+
+# Data handling
+pandas>=2.0.0
+
+# Token counting / text utilities
+tiktoken>=0.8.0
+
+# Terminal formatting
+rich>=13.7.0
+
+# Async support
+aiohttp>=3.10.0
+
+# Optional retry utilities
+tenacity>=9.0.0
+
+# For notebook testing (optional)
+ipykernel>=6.29.0
+jupyter>=1.0.0
+
+# Web Framework & Server
+fastapi>=0.100.0
+uvicorn>=0.23.0

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autonomous Research Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Agentic Research Studio</h1>
+            <p>Orchestrating autonomous agents to synthesize raw web data into vetted analysis.</p>
+        </header>
+
+        <main>
+            <section class="control-panel">
+                <input type="text" id="topicInput" placeholder="Enter an analytical topic (e.g., AI Impact on New Delhi)...">
+                <button id="runBtn" onclick="startResearch()">Launch Agents</button>
+            </section>
+
+            <div id="loader" class="hidden">
+                <div class="spinner"></div>
+                <p id="statusText">Deploying Search Agent to scan live digital signals...</p>
+            </div>
+
+            <section id="resultsPanel" class="hidden">
+                <div class="grid-layout">
+                    <div class="card main-report">
+                        <div class="card-header">
+                            <h2>Synthesized Research Report</h2>
+                            <button id="downloadReportBtn" class="download-btn hidden" onclick="downloadReport()">Download PDF</button>
+                        </div>
+                        <div id="reportBox" class="markdown-body"></div>
+                    </div>
+
+                    <div class="right-column">
+                        <div class="card critique-card">
+                            <div class="card-header">
+                                <h2>Agent Vetting & Score</h2>
+                                <button id="downloadCritiqueBtn" class="download-btn hidden" onclick="downloadCritique()">Download PDF</button>
+                            </div>
+                            <div id="critiqueBox" class="markdown-body"></div>
+                        </div>
+
+                        <div class="card step-data">
+                            <h2>Telemetry & Raw Context</h2>
+                            <details>
+                                <summary>Scraped Raw Content Snapshot</summary>
+                                <pre id="scrapedBox"></pre>
+                            </details>
+                            <details>
+                                <summary>Tavily Search Engine Logs</summary>
+                                <pre id="searchBox"></pre>
+                            </details>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
